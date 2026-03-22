@@ -1,0 +1,9 @@
+Llama-2-7b-hf
+gemma-7b
+Meta-Llama-3_1-8B-Instruct
+Llama-2-70b-hf
+Mixtral-8x7B-Instruct-v0.1
+Meta-Llama-3_1-70B-Instruct
+gpt-4o-mini
+gpt-4o-2024-08-06
+claude-3-5-sonnet-20241022
